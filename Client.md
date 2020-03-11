@@ -17,8 +17,6 @@ Num can be the number of messages that you want to retrieve from the Queue which
 
 Num can also be "all" which will return a list of all the messages that have been recieved
 
- Add a custom footer
-
 ## client.send(name, message)
 The name is the name of the recipient who the messsage is going to be sent to,
 
